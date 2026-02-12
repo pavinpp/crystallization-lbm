@@ -45,6 +45,19 @@ python scripts/phase1_2d_run.py --input path/to/slice.tif --method otsu --fill_h
 - `--crop x,y,w,h`: To process only a sub-region.
 - `--median_radius`: Controls denoising strength (default 2).
 
+### 4. 3D Volume Processing
+
+Process a full TIFF stack into a 3D mask:
+
+```bash
+python scripts/phase1_3d_run.py --input path/to/stack.tif --method otsu --fill_holes --crop 25,25,350,100 --z_range 125,425
+```
+
+Key 3D arguments:
+
+- `--crop x,y,w,h`: XY crop applied to every slice.
+- `--z_range start,end`: Z crop (depth slice range) to remove empty space above/below the sample.
+
 ## Outputs
 
 - **data/processed/**: Contains the `.npy` binary mask (for simulation) and a `.png` preview.
