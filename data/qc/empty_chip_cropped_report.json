@@ -1,0 +1,12 @@
+{
+  "filename": "empty_chip_cropped",
+  "dimensions": [
+    100,
+    325
+  ],
+  "method": "otsu",
+  "solid_fraction": 0.5853,
+  "porosity": 0.4147,
+  "solid_components_count": 16,
+  "pore_components_count": 10
+}

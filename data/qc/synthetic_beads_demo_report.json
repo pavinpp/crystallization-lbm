@@ -1,0 +1,12 @@
+{
+  "filename": "synthetic_beads_demo",
+  "dimensions": [
+    512,
+    512
+  ],
+  "method": "otsu",
+  "solid_fraction": 0.8063,
+  "porosity": 0.1937,
+  "solid_components_count": 1,
+  "pore_components_count": 17
+}
